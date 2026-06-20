@@ -1,6 +1,6 @@
 # ZgadnijLiczbe2.0
 
-Projekt akademicki realizowany w ramach przedmiotu Programowanie Obiektowe / Algorytmy. Gra konsolowa napisana w języku C#, polegająca na odgadywaniu wylosowanej liczby z wykorzystaniem mechanizmów programowania obiektowego (OOP).
+Projekt akademicki realizowany w ramach przedmiotu Programowanie Obiektowe. Gra konsolowa napisana w języku C#, polegająca na odgadywaniu wylosowanej liczby z wykorzystaniem mechanizmów programowania obiektowego (OOP). Jest to sequel projektu **ZgadnijLiczbe**.
 
 ## 🚀 Funkcje aplikacji
 
